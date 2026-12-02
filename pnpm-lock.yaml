@@ -186,8 +186,8 @@ importers:
   .:
     dependencies:
       '@kitschpatrol/tldraw-cli':
-        specifier: ^6.1.1
-        version: 6.1.1
+        specifier: ^6.1.2
+        version: 6.1.2
       path-type:
         specifier: ^6.0.0
         version: 6.0.0
@@ -938,8 +938,8 @@ packages:
     engines: {node: ^24.16.0 || >=26.3.0}
     hasBin: true
 
-  '@kitschpatrol/tldraw-cli@6.1.1':
-    resolution: {integrity: sha512-MARESS40Pd/dr+65AbfDogx2zFEZEkYNvz5wn24vZQRYabS+3P4TuGYSwpaslOlBP3E+ZXEN+e9B7N/6zG1ZKg==}
+  '@kitschpatrol/tldraw-cli@6.1.2':
+    resolution: {integrity: sha512-UQZrlzSH+z6xoiw5jfse18zkbkD4Z1a5QRu36ZCHK3G7Bpl6uE2IClLW7khOLcploVIXTkAYVTMRO8sLFHmeXA==}
     engines: {node: ^22.22.2 || ^24.0.0 || >=26.0.0}
     hasBin: true
 
@@ -4583,6 +4583,10 @@ packages:
     resolution: {integrity: sha512-Y9wXQivjRX0REtwpA9+n0bYYypWESn3cWtW2vazymw711qn+AQXxzZjRqhANYGBLIMC1UzVdpwe/1hHQwHfwng==}
     engines: {node: '>=20'}
 
+  plur@7.0.0:
+    resolution: {integrity: sha512-ro0JlacLO283guqut4kmWEEWSI4jUl6pmNffworQGM4nwfAMkMCN6RiVip/hgyVsfFJ0MxzQyU0Mk/YV3oxTHg==}
+    engines: {node: '>=22'}
+
   pluralize@8.0.0:
     resolution: {integrity: sha512-Nc3IT5yHzflTfbjgqWcCPpo7DaKy4FnpB0l/zCAW0Tc7jxAiuqSxHasntB3D7887LSrA93kDJ9IXovxJYxyLCA==}
     engines: {node: '>=4'}
@@ -5185,8 +5189,8 @@ packages:
     resolution: {integrity: sha512-bzyZ1e88w9O1iNJbKnOlvYTrWPDl46O1bG0D3XInv+9tkPrxrN8jUUTiFlDkkmKWgn1M6CfIA13SuGqOa9Korw==}
     engines: {node: '>=14'}
 
-  sisteransi@2.0.0:
-    resolution: {integrity: sha512-2WCqLdt12eN6ehLI50S2/ZxoowXU3DD1KVPRyVP0WEsFahrGZZmCdq1K59qjJljMRIDTwx1D9YaRK+hDneBUMg==}
+  sisteransi@2.0.1:
+    resolution: {integrity: sha512-Xeg0ma58PRiVJnAZKotI4Re8LKcjRIvle3ynYviPguyb7NVYgMqnhCf0zQxxkKj26vxL0ZPsC9cicDyRDeZbwA==}
     engines: {node: '>=20'}
 
   slash@5.1.0:
@@ -6061,14 +6065,14 @@ snapshots:
     dependencies:
       fast-string-width: 3.0.2
       fast-wrap-ansi: 0.2.2
-      sisteransi: 2.0.0
+      sisteransi: 2.0.1
 
   '@clack/prompts@1.9.0':
     dependencies:
       '@clack/core': 1.6.0
       fast-string-width: 3.0.2
       fast-wrap-ansi: 0.2.2
-      sisteransi: 2.0.0
+      sisteransi: 2.0.1
 
   '@cspell/cspell-bundled-dicts@10.6.0':
     dependencies:
@@ -7058,7 +7062,7 @@ snapshots:
       - stylelint-order
       - typescript
 
-  '@kitschpatrol/tldraw-cli@6.1.1':
+  '@kitschpatrol/tldraw-cli@6.1.2':
     dependencies:
       '@hono/node-server': 2.1.11(hono@4.13.23)
       '@sindresorhus/slugify': 3.0.1
@@ -7070,7 +7074,7 @@ snapshots:
       natural-orderby: 5.0.0
       open: 11.0.4
       path-type: 6.0.0
-      plur: 6.0.0
+      plur: 7.0.0
       pretty-ms: 10.0.0
       puppeteer: 25.19.0
       uint8array-extras: 1.6.0
@@ -11160,6 +11164,10 @@ snapshots:
     dependencies:
       irregular-plurals: 4.2.0
 
+  plur@7.0.0:
+    dependencies:
+      irregular-plurals: 4.2.0
+
   pluralize@8.0.0: {}
 
   possible-typed-array-names@1.1.0: {}
@@ -11999,7 +12007,7 @@ snapshots:
 
   signal-exit@4.1.0: {}
 
-  sisteransi@2.0.0: {}
+  sisteransi@2.0.1: {}
 
   slash@5.1.0: {}
 
