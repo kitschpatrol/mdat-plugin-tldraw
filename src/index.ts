@@ -8,6 +8,7 @@ import { z } from 'zod'
 
 export default defineConfig({
 	tldraw: {
+		// eslint-disable-next-line unicorn/prefer-options-parameter -- mdat invokes rule content functions with positional (options, context) arguments
 		async content(options?: unknown, context?) {
 			// Src is required, may be a path to a local tldr file or a URL
 			const {
