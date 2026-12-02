@@ -7,6 +7,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 (Node.js support requirements have sometimes increased in minor or patch releases.)
 
+Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschpatrol/chagent).
+
+## [3.0.3] - 2026-12-02
+
+### Documentation
+
+- Update the README’s contributing section to describe `ksc`, `mdat`, and `chagent`, link to the changelog, and simplify the wording on unsolicited pull requests.
+
+### Maintenance
+
+- Raise the runtime requirement for `@kitschpatrol/tldraw-cli` to `^6.1.2` and update its pnpm release-age exemption.
+- Backfill the changelog, integrate `chagent` `^0.8.0` into `pnpm release` to generate future entries, and update the GitHub release-notes action to v3.
+- Update pnpm to 12.25.1 and refresh shared-config, the mdat development dependency, tsdown, and Vitest. Adopt shared lint defaults and remove the obsolete `unrs-resolver` build approval.
+- Refresh the GitHub Actions used for CI, repository metadata sync, and automated dependency-update pull requests.
+
 ## [3.0.2] - 2026-11-02
 
 ### Changed
@@ -224,3 +239,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [3.0.0]: https://github.com/kitschpatrol/mdat-plugin-tldraw/compare/v2.0.3...v3.0.0
 [3.0.1]: https://github.com/kitschpatrol/mdat-plugin-tldraw/compare/v3.0.0...v3.0.1
 [3.0.2]: https://github.com/kitschpatrol/mdat-plugin-tldraw/compare/v3.0.1...v3.0.2
+[3.0.3]: https://github.com/kitschpatrol/mdat-plugin-tldraw/compare/v3.0.2...v3.0.3
